@@ -1,0 +1,30 @@
+# ------------------------------------------------------------
+# Private data and secrets: never commit these.
+# ------------------------------------------------------------
+
+# Real settings (ntfy topic, email address). Commit settings.example.json instead.
+Automation/settings.json
+
+# Secrets
+Automation/*.token.xml
+Automation/*.cred.xml
+client_secret*.json
+**/client_secret*.json
+
+# Generated output with real numbers
+Automation/Logs/
+Automation/Reports/
+
+# Personal lists and source data
+Automation/watchlist.csv
+Fidelity Account Orders/
+*Accounts_History*.csv
+*.RData
+
+# Old versions kept locally
+Automation/Archive/
+
+# Windows / editor clutter
+Thumbs.db
+desktop.ini
+.vscode/

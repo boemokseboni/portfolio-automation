@@ -1,0 +1,29 @@
+Ticker,Sector,Weight,AsOf,Source
+ROST,Consumer cyclical,100,12/8/2026,Yahoo Finance
+VGT,Consumer cyclical,0.05,12/8/2026,Yahoo Finance
+VGT,Financials,0.2,12/8/2026,Yahoo Finance
+VGT,Industrials,0.32,12/8/2026,Yahoo Finance
+VGT,Materials,0.01,12/8/2026,Yahoo Finance
+VGT,Technology,99.42,12/8/2026,Yahoo Finance
+VTI,Communication,7.86,12/8/2026,Yahoo Finance
+VTI,Consumer cyclical,9.16,12/8/2026,Yahoo Finance
+VTI,Consumer defensive,4.68,12/8/2026,Yahoo Finance
+VTI,Energy,4.08,12/8/2026,Yahoo Finance
+VTI,Financials,12.35,12/8/2026,Yahoo Finance
+VTI,Health care,10.93,12/8/2026,Yahoo Finance
+VTI,Industrials,8.85,12/8/2026,Yahoo Finance
+VTI,Materials,1.83,12/8/2026,Yahoo Finance
+VTI,Real estate,2.26,12/8/2026,Yahoo Finance
+VTI,Technology,35.9,12/8/2026,Yahoo Finance
+VTI,Utilities,2.09,12/8/2026,Yahoo Finance
+VXUS,Communication,4.32,12/8/2026,Yahoo Finance
+VXUS,Consumer cyclical,7.86,12/8/2026,Yahoo Finance
+VXUS,Consumer defensive,5.12,12/8/2026,Yahoo Finance
+VXUS,Energy,5.33,12/8/2026,Yahoo Finance
+VXUS,Financials,23.32,12/8/2026,Yahoo Finance
+VXUS,Health care,7.56,12/8/2026,Yahoo Finance
+VXUS,Industrials,14.8,12/8/2026,Yahoo Finance
+VXUS,Materials,6.92,12/8/2026,Yahoo Finance
+VXUS,Real estate,2.38,12/8/2026,Yahoo Finance
+VXUS,Technology,19.35,12/8/2026,Yahoo Finance
+VXUS,Utilities,3.03,12/8/2026,Yahoo Finance

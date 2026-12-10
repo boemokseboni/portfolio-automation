@@ -1,0 +1,49 @@
+{
+  "HistoryCsv": "Fidelity Account Orders\\Accounts_History.csv",
+  "MoneyMarketSymbols": ["FZFXX", "SPAXX"],
+  "BenchmarkTicker": "VTI",
+  "WeightBands": {
+    "ROST": { "Min": 0,  "Max": 5  },
+    "VGT":  { "Min": 10, "Max": 15 },
+    "VTI":  { "Min": 40, "Max": 75 },
+    "VXUS": { "Min": 25, "Max": 35 }
+  },
+  "Regions": {
+    "VTI": "US",
+    "VGT": "US",
+    "ROST": "US",
+    "VXUS": "International"
+  },
+  "Alerts": {
+    "MovePct": { "Daily": 3, "Weekly": 5, "Monthly": 10 },
+    "NearBandPoints": 0.5,
+    "IdleCashDollars": 25,
+    "CsvStaleDays": 35
+  },
+  "Sectors": {
+    "RefreshDays": 30,
+    "WorldBlend": { "VTI": 0.63, "VXUS": 0.37 }
+  },
+  "MarketPulse": [
+    { "Ticker": "VOO", "Label": "US large companies (S&P 500)" },
+    { "Ticker": "QQQ", "Label": "US tech-heavy (Nasdaq-100)" },
+    { "Ticker": "VB",  "Label": "US small companies" },
+    { "Ticker": "BND", "Label": "US bonds" },
+    { "Ticker": "GLD", "Label": "Gold" }
+  ],
+  "Notify": {
+    "Enabled": false,
+    "NtfyServer": "https://ntfy.sh",
+    "NtfyTopic": "CHANGE-ME",
+    "IncludeDollarAmounts": false
+  },
+  "Email": {
+    "Enabled": false,
+    "SmtpServer": "smtp.gmail.com",
+    "Port": 587,
+    "From": "you@example.com",
+    "To": "you@example.com",
+    "CredentialFile": "gmail.cred.xml",
+    "AttachPdf": true
+  }
+}
